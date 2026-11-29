@@ -1,47 +1,12 @@
 {
   "user": "ather-ops",
-  "scraped": "2026-11-28T08:16:59",
+  "scraped": "2026-11-29T07:50:05",
   "first_year": "2025",
   "last_year": "2026",
-  "total": 943,
-  "current_streak": 6,
+  "total": 950,
+  "current_streak": 7,
   "longest_streak": 62,
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -1861,6 +1826,11 @@
       "date": "2026-11-28",
       "level": 2,
       "count": 12
+    },
+    {
+      "date": "2026-11-29",
+      "level": 1,
+      "count": 6
     }
   ]
 }
