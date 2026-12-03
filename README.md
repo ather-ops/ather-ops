@@ -1,233 +1,158 @@
-<!-- Ather Assadullah Peer (@ather-ops) — profile README -->
-<!-- Layout inspired by github.com/tysoncung, rebuilt in a monochrome slate
-     palette with no emoji. All motion is either the capsule hero (external)
-     or self-hosted SVGs in this repo, so nothing 404s. -->
+# Ather Assadullah Peer
 
-<div align="center">
+**GenAI Engineer (Fresher) · AI/ML Intern Candidate · RAG and Agentic AI**
 
-<!-- HERO -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,1:334155,2:475569,3:64748b,4:94a3b8,5:cbd5e1&height=200&section=header&text=Ather%20Assadullah%20Peer&fontSize=44&fontColor=0f172a&animation=twinkling&fontAlignY=34&desc=ML%20%2F%20AI%20Engineer%20%C2%B7%20RAG%20Systems%20%C2%B7%20Agentic%20AI%20%C2%B7%20LLM%20Apps&descAlignY=56&descSize=17" width="100%"/>
+Self-taught GenAI engineer (fresher) who builds and deploys RAG and agentic AI applications. Three live apps: PayPal Copilot, Amazn AI and Xpect AI. Core ML algorithms implemented from scratch in NumPy. Seeking an AI/ML or GenAI internship in India.
 
-<!-- TYPING -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1500&color=334155&center=true&vCenter=true&width=620&lines=Building+production+RAG+systems;Building+multi-tool+agentic+AI;Writing+ML+algorithms+from+scratch;917+contributions+in+the+last+year;100%2B+LeetCode+problems+solved" alt="Typing animation" width="620"/>
+**Contact**
 
-<br/>
-
-<!-- SOCIAL BADGES -->
-<a href="https://linkedin.com/in/ather-assadullah-164492301"><img src="https://img.shields.io/badge/LinkedIn-1f2937?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/PeerAther47970"><img src="https://img.shields.io/badge/X-1f2937?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://portfolio-two-pink-24.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-1f2937?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-<a href="mailto:peerather07@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/github/followers/ather-ops?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=334155&color=cbd5e1" alt="Followers" />
-<img src="https://img.shields.io/github/stars/ather-ops?label=Stars&style=for-the-badge&logo=github&logoColor=white&labelColor=334155&color=cbd5e1" alt="Stars" />
-
-</div>
-
-<br/>
+- Email: peerather07@gmail.com
+- GitHub: github.com/ather-ops
+- LinkedIn: linkedin.com/in/ather-assadullah-164492301
+- LeetCode: leetcode.com/u/vidTNi3J3b
+- Portfolio: portfolio-two-pink-24.vercel.app
 
 ---
 
-<!-- ABOUT ME -->
-## About Me
+## Skills
 
-Self-taught AI/ML engineer building **production RAG systems**, **multi-tool agentic assistants**, and **ML algorithms from mathematical first principles** — no shortcuts, no abstractions I haven't understood at the layer beneath.
+**Languages:** Python, SQL, C, C++
 
-| | |
-|---|---|
-| **Role** | ML / AI Engineer |
-| **Focus** | RAG Systems · Agentic AI · LLM Applications |
-| **Location** | Bangalore, India — open to remote roles worldwide |
-| **Education** | CSE in AI/ML at LPU present |
-| **Currently shipping** | Xpect AI (RAG over 8,807 Netflix titles) and Amazn AI (multi-tool agentic assistant) |
+**GenAI and LLM:** RAG, FAISS, SentenceTransformers, embeddings, semantic search, prompt design, Groq API (LiteLLM), Gemini API, ChromaDB
 
-**Stack**
+**Agents:** smolagents (CodeAgent), Groq function calling, tool calling, multi-tool orchestration, ReAct
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Python (Advanced), C, C++, SQL |
-| **Data** | Pandas, NumPy, Matplotlib, Seaborn |
-| **ML / AI** | Scikit-learn, Linear & Logistic Regression, KNN, Naive Bayes, SVM, Ridge, Lasso, Decision Trees, Random Forest, Gradient Boosting |
-| **RAG & LLMs** | FAISS, SentenceTransformers, Groq (LiteLLM), Gemini API, ChromaDB, Prompt Engineering, Semantic Search |
-| **Agentic AI** | smolagents CodeAgent, Multi-tool Orchestration, Tool Calling, ReAct |
+**Backend and APIs:** FastAPI, REST APIs (PayPal Sandbox, OAuth), Streamlit, Google Sheets API, pytest, Git and GitHub
 
-**By the numbers**
+**ML and data:** scikit-learn, regression, KNN, Naive Bayes, SVM, Ridge and Lasso, decision trees, random forest, gradient boosting, cross-validation, ROC-AUC, Pandas, NumPy, Matplotlib, Seaborn, EDA, SQL (SQLite)
 
-| | |
-|---|---|
-| **GitHub** | 917 contributions in the last year across 14 repositories |
-| **LeetCode** | 100+ solved — Array 85, Math 30, Hash Table 24, Binary Search 24 |
-| **Badges** | 50 Days Badge 2026 · 100 Days Badge 2026 |
-| **ML from scratch** | 9 algorithms in NumPy — Ridge matches Scikit-learn exactly |
-
-**Project evolution:** Classical ML → SQL analytics → RAG → multi-tool agents — every stage deployed live.
+**Currently learning:** Docker, AWS, PyTorch
 
 ---
 
-<!-- PORTRAIT + INFO CARD -->
-<table>
- <tr>
- <td align="center" valign="top">
- <img src="photo-reveal.svg" width="370" alt="Portrait of Ather Assadullah Peer" />
- </td>
- <td align="center" valign="top">
- <img src="info-card.svg" width="490" alt="Ather's info card" />
- </td>
- </tr>
-</table>
+## Projects
+
+### PayPal Copilot: Merchant Dispute Analysis Agent — Deployed
+
+Live: https://paypal-copilot-agenta.streamlit.app
+Code: https://github.com/ather-ops/paypal-copilot
+Stack: Python, Groq function calling, FAISS, SentenceTransformers, PayPal REST API (Sandbox), Streamlit, pytest
+
+- Built an AI agent that analyses PayPal merchant disputes: it pulls disputes from the PayPal Sandbox REST API (OAuth with access-token caching and error handling), retrieves policy guidance, and returns one of five structured recommendations (FIGHT, REFUND, OFFER, GATHER_MORE_EVIDENCE, ESCALATE) for human review.
+- Wrote a custom agent loop on Groq function calling (temperature 0.1, up to 5 tool rounds) with an explicit 3-tool allowlist (policy search, list disputes, dispute details), so the model cannot execute arbitrary code.
+- Built the policy RAG tool on FAISS with all-MiniLM-L6-v2 embeddings over a PayPal dispute knowledge base; wrote a 20-question labelled retrieval test set (pass means the expected policy entry is in the top 3) with out-of-scope checks, and 5 pytest tests for auth, disputes, dispute details, policy search and the agent.
+
+### Amazn AI: Multi-Tool Agentic Assistant — Deployed
+
+Live: https://amazn-agentic-ai.streamlit.app
+Code: https://github.com/ather-ops/retail-support-agent
+Stack: Python, smolagents, FAISS, SentenceTransformers, Groq (LiteLLM), Google Sheets API, PyMuPDF, Streamlit
+
+- Built a multi-tool agent that routes each request to a product search tool, a support knowledge base tool or a live order lookup tool, and combines several tools in one answer (for example order status plus return policy).
+- Designed adaptive execution: a 2-step fast agent handles simple requests and falls back to a 10-step agent on failure; model calls use 3 retries and a 60-second timeout.
+- Built two independent RAG pipelines with separate FAISS indexes: 1,465 products, and 476 chunks (PyMuPDF) from a 134-page Amazon-style support knowledge base; top-5 cosine retrieval.
+- Added prompt guardrails (no invented details, say when context is insufficient) and a read-only Google Sheets order tool with credentials in environment secrets.
+
+### Xpect AI: Semantic Movie Search with RAG — Deployed (v1); recommendation system in development
+
+Live: https://x-ai-test.streamlit.app
+Code: https://github.com/ather-ops/Xpect-AI
+Stack: Python, FAISS, SentenceTransformers, Groq (openai/gpt-oss-20b), Streamlit
+
+- Built an end-to-end RAG pipeline over 8,807 Netflix titles: data cleaning and EDA, 384-dimensional embeddings, FAISS exact search, top-5 retrieval, and a system prompt that restricts answers to the retrieved context. Shipped solo in 15 days.
+- Rebuilt the retrieval layer from scratch, replacing ChromaDB and NLTK with FAISS and lightweight Python preprocessing, and moved generation from Gemini 2.5 Flash to Groq (openai/gpt-oss-20b), chosen for inference speed.
+- Currently building: a full Netflix-style movie recommendation system on top of the semantic search (in development).
+
+### Atlas Agent: Autonomous AI Assistant — In development
+
+Code: https://github.com/ather-ops/atlas-agent
+Stack: Python, smolagents, Hugging Face Inference API, Gradio, OpenWeather API
+
+- Built a smolagents agent that plans and selects tools; working tools are date and time, system information and live weather behind a Gradio interface. More tools are being added (in development); RAG memory and multi-agent orchestration are planned.
+
+### ML Algorithms from Scratch — Complete
+
+Code: https://github.com/ather-ops/Supervised-ML-from-scratch
+Stack: Python, NumPy, Pandas, Matplotlib
+
+- Implemented linear regression, logistic regression, KNN, Naive Bayes, SVM, Ridge and Lasso with gradient descent, plus ROC-AUC, confusion-matrix metrics and cross-validation, without scikit-learn.
+- Checked Ridge and Lasso against scikit-learn on the same split: Ridge matches exactly (MSE 0.4598, R2 0.9767); Lasso is close (R2 0.9695 vs 0.9751).
+
+### Decision Tree and Random Forest from Scratch — Complete
+
+Code: https://github.com/ather-ops/decision-trees-forest
+Stack: Python, NumPy, scikit-learn
+
+- Built entropy-based decision trees and a bagged random forest (bootstrap sampling, out-of-bag score), with scikit-learn and gradient boosting counterparts for comparison.
+- On Titanic (seed 42, 178 held-out rows): decision tree 80.3% and random forest 80.9% test accuracy; out-of-bag score 82.2%.
+
+### Spam Detection: Decision Threshold Tuning — Complete
+
+Code: https://github.com/ather-ops/Supervised-ML-with-Scikit-Learn
+Stack: Python, scikit-learn, Pandas, Matplotlib
+
+- Logistic regression classifier after EDA, imputation, outlier handling, binning and one-hot encoding; tuned the decision threshold with confusion matrices to cut missed spam (false negatives) from 70+ to 11 at 0.65.
+
+### Rain Predictor — Deployed
+
+Live: https://rain-predictor-app.streamlit.app
+Code: https://github.com/ather-ops/Rain-Predictor-App
+Stack: Python, scikit-learn, Pandas, Streamlit
+
+- Logistic regression on 547 records: mean imputation, binning and one-hot encoding (6 raw columns to 19 features), standard scaling. Test accuracy 61.8% on 165 held-out rows, against a 53.9% majority-class baseline.
+
+### Customer Churn Predictor — Deployed
+
+Live: https://customer-churn-predictor-v2.streamlit.app
+Code: https://github.com/ather-ops/Customer-churn-predictor
+Stack: Python, scikit-learn, Pandas, joblib, Streamlit
+
+- Logistic regression churn pipeline (one-hot encoding, scaling, ROC-AUC, tuned threshold); saved model, scaler and training columns with joblib so inference matches training; batch prediction in Streamlit.
+
+### Cafe Sales Analysis: Data Cleaning and EDA — Complete
+
+Code: https://github.com/ather-ops/Supervised-ML-from-scratch (Cafe-Sales-Analysis.ipynb)
+Stack: Python, Pandas, NumPy, Matplotlib, Seaborn
+
+- Cleaned a dirty 10,000-transaction dataset (missing values, error placeholders, type fixes), engineered day, item, price and size categories, and treated outliers with IQR removal and capping.
+- EDA across items, locations, payments and time: Salad led revenue despite Juice selling more, weekdays out-earned weekends (Rs 64,897 vs 24,346), and about 40% of sales had no location.
+
+### Hospital Management SQL — Complete
+
+Live: https://hospital-management--agent.streamlit.app
+Code: https://github.com/ather-ops/Hospital-Management-SQL
+Stack: SQL, SQLite, CSV reporting
+
+- Designed a relational database (patients, doctors, appointments, treatments, billing) in SQLite with multi-table analytical SQL (joins, aggregations, grouping) and CSV reports.
+
+### PulseMesh: Async API Intelligence Engine — Deployed
+
+Live: https://pulsh-mesh.streamlit.app
+Code: https://github.com/ather-ops/pulsemesh
+Stack: Python, asyncio, aiohttp, Pandas, Streamlit
+
+- Concurrent data-aggregation engine that fans out across multiple real-world APIs in parallel, normalizes the responses, and surfaces structured intelligence in a single Streamlit dashboard.
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-## Contribution Graph
+## Achievements
 
-<p align="center">
- <img src="contrib-heatmap.svg" alt="Ather's contribution graph" />
-</p>
-
-<p align="center">
- <img src="streak-graph.svg" alt="Ather's day streak graph" />
-</p>
+- Amazon ML Summer School 2026: top 23% of 1,34,421 applicants at CV and SOP screening; invited to the selection test.
+- Since AI Hackathon 2026 (Turku, Finland, 6-8 Nov 2026): accepted to a 72-hour in-person event with 15 company challenges.
+- LeetCode: 150+ problems solved.
+- GitHub: 917 contributions in the last year.
 
 ---
 
-<!-- EDUCATION -->
+## Certifications
+
+- Hugging Face Agents Course: completed (smolagents, ReAct, tool use, multi-agent systems).
+- GenAI Powered Data Analytics Job Simulation, Tata Group via Forage (May-Jun 2026): EDA and risk profiling, delinquency prediction with AI, collections strategy.
+
+---
+
 ## Education
 
-**CSE in AI/ML at LPU present**
+Bachelor of Computer Applications (BCA), Lovely Professional University, 2026 - expected 2029
 
-Self-study parallel track on agentic AI, RAG systems, and mathematical ML foundations.
-
----
-
-<!-- WHAT I BUILD -->
-## What I Build
-
-| Area | Details |
-|---|---|
-| **RAG Systems** | End-to-end pipelines with FAISS, SentenceTransformers, Groq, Gemini, ChromaDB, Prompt Engineering, Semantic Search — sub-second retrieval at scale |
-| **Agentic AI** | smolagents CodeAgent, multi-tool orchestration, tool calling, ReAct agents; LangGraph (learning) |
-| **ML from Scratch** | Linear/Logistic Regression, KNN, Naive Bayes, SVM, Ridge, Lasso, Decision Tree, Random Forest, Gradient Descent — built in NumPy |
-| **Data Analysis** | Pandas, NumPy, Matplotlib, Seaborn — EDA, data cleaning, feature engineering, outlier treatment |
-| **SQL & Databases** | Normalized schema design, JOINs, window functions, aggregations, grouping, CSV reporting (SQLite) |
-| **Full-Stack Deployment** | FastAPI, Streamlit Cloud, HuggingFace Spaces, Vercel, Google Sheets API, PyMuPDF |
-
----
-
-<!-- PRODUCTS -->
-## My Projects
-
-<div align="center">
-
-| | Project | Description |
-|:--:|---------|-------------|
-| A | [**Xpect AI**](https://x-ai-test.streamlit.app) | Semantic movie search with RAG over **8,807 Netflix titles** — 384-dim `all-MiniLM-L6-v2` embeddings, FAISS exact top-5 retrieval, Groq `openai/gpt-oss-20b`. Zero to deployment in 15 days, 183 commits. **Live** |
-| B | [**Amazn AI**](https://amazn-agentic-ai.streamlit.app) | Multi-tool agentic assistant — smolagents `CodeAgent` routes between Product RAG, Support RAG and live order lookup. Two independent FAISS pipelines, 134-page support KB via PyMuPDF, Google Sheets API for orders. **Live** |
-| C | [**PulseMesh**](https://pulsh-mesh.streamlit.app) | Async API intelligence engine — concurrent multi-API aggregation with `asyncio` / `aiohttp`, normalized into one Streamlit dashboard. **Live** |
-| D | [**Atlas Agent**](https://github.com/ather-ops/atlas-agent) | Autonomous assistant that reasons, plans and selects tools — date/time, system info and live weather today; RAG memory and multi-agent orchestration planned. **In development** |
-| E | [**Hospital Management SQL**](https://github.com/ather-ops/Hospital-Management-SQL) | Relational database design (patients, doctors, appointments, treatments, billing) with multi-table analytical SQL and CSV reporting. **Live** |
-| F | [**Rain Predictor App**](https://github.com/ather-ops/Rain-Predictor-App) | Rainfall classification web app — feature pipeline, trained classifier with saved scaler and model, Streamlit interface. **Code** |
-| G | [**Customer Churn Predictor**](https://github.com/ather-ops/Customer-churn-predictor) | Customer retention classifier so churn action can be targeted at the right accounts. **Code** |
-| H | [**ML Algorithms from Scratch**](https://github.com/ather-ops/Supervised-ML-from-scratch) | Nine algorithms in NumPy — Ridge matches Scikit-learn exactly (MSE 0.4598, R² 0.9767); Titanic random forest at **80.9%** test accuracy. **Code** |
-| I | [**Cafe Sales Analysis**](https://github.com/ather-ops/Supervised-ML-from-scratch) | Cleaned 10,000 transactions, IQR removal and capping, then EDA: Salad led revenue, weekdays **Rs 64,897** vs weekends 24,346, ~40% had no location. **Code** |
-
-</div>
-
----
-
-<!-- TECH STACK -->
-## Tech Stack
-
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-1f2937?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-334155?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-334155?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-1f2937?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Data & Visualization
-![Pandas](https://img.shields.io/badge/Pandas-1f2937?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-334155?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-334155?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-475569?style=for-the-badge&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-334155?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### ML / AI
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1f2937?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-334155?style=for-the-badge&logo=faiss&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-334155?style=for-the-badge&logo=groq&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-475569?style=for-the-badge&logo=pytorch&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-1f2937?style=for-the-badge&logo=huggingface&logoColor=white)
-
-### Agentic AI & RAG
-![smolagents](https://img.shields.io/badge/smolagents-1f2937?style=for-the-badge&logo=huggingface&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-334155?style=for-the-badge&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-475569?style=for-the-badge&logo=chroma&logoColor=white)
-![SentenceTransformers](https://img.shields.io/badge/SentenceTransformers-334155?style=for-the-badge&logo=huggingface&logoColor=white)
-
-### Tools & Deployment
-![Streamlit](https://img.shields.io/badge/Streamlit-1f2937?style=for-the-badge&logo=streamlit&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=for-the-badge&logo=fastapi&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-1f2937?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-334155?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-**Languages:** Python (Advanced), C, C++, SQL
-**Data Analysis:** Pandas, NumPy, Matplotlib, Seaborn, EDA, data cleaning, feature engineering
-**ML / AI:** Scikit-learn, linear and logistic regression, KNN, Naive Bayes, SVM, Ridge and Lasso, decision trees, random forest, gradient descent, gradient boosting; PyTorch (learning)
-**RAG & LLMs:** RAG pipelines, FAISS, SentenceTransformers, Groq API (LiteLLM), Gemini API, ChromaDB, Prompt Engineering, Semantic Search
-**Agentic AI:** smolagents (CodeAgent), multi-tool orchestration, tool calling, ReAct agents; LangGraph (learning)
-**Tools & Cloud:** Streamlit Cloud, HuggingFace Spaces, Vercel, Git/GitHub, Google Sheets API (gspread), PyMuPDF; FastAPI and AWS (learning)
-
----
-
-<!-- ACHIEVEMENTS -->
-## Key Achievements
-
-<div align="center">
-
-| | Achievement | Detail |
-|:--:|-------------|--------|
-| A | **Amazon ML Summer School 2026** | Top **23%** of 1,34,421 applicants nationwide. Cleared CV + SOP screening; invited to the selection test. |
-| B | **Since AI Hackathon 2026** | Accepted to a 72-hour in-person AI hackathon in Turku, Finland (6–8 Nov 2026) with 15 company challenges. |
-| C | **Tata Group GenAI Job Simulation** | GenAI Powered Data Analytics — EDA and risk profiling, delinquency prediction, business storytelling, AI-driven collections strategy. |
-| D | **100+ LeetCode Problems** | Array 85, Math 30, Hash Table 24, Binary Search 24. Earned the **50 Days** and **100 Days Badges 2026**. |
-| E | **Two Production AI Apps** | Xpect AI (RAG, zero to deployment in 15 days; 183 commits) and Amazn AI (multi-tool agent) — both live. |
-| F | **917 Contributions in a Year** | Across 14 public repositories, maintained alongside the CSE program. |
-| G | **Nine ML Algorithms from Scratch** | Ridge matching Scikit-learn exactly (MSE 0.4598, R² 0.9767) and a Titanic random forest at 80.9% test accuracy. |
-
-</div>
-
----
-
-<!-- COURSES -->
-## Relevant Courses & Learning
-
-- **Google ML Crash Course** — neural networks, embeddings, LLMs, RAG (ongoing)
-- **Hugging Face Agents Course** — smolagents, ReAct (Units 1–2 completed)
-- **Learn PyTorch for Deep Learning (Zero to Mastery)** — in progress
-- **Advanced Python** — decorators, generators, async, OOP, type hints (in progress)
-- **AWS Cloud Fundamentals** — EC2, S3, Lambda (in progress)
-- **Next:** Transformers, LLM fine-tuning (LoRA), AWS deployment
-
----
-
-<!-- WHAT I BRING -->
-## What I Bring to a Team
-
-**Production Velocity** — Shipped Xpect AI (RAG) and Amazn AI (multi-tool agent), zero to live
-**Mathematical Depth** — Nine ML algorithms implemented in NumPy, validated line-by-line against Scikit-learn
-**Agentic AI Focus** — smolagents CodeAgent, multi-tool orchestration, RAG memory in progress
-**Remote Discipline** — Daily commits, written-first communication, no-supervision-required execution
-
----
-
-<br/>
-
-<div align="center">
-
- **peerather07@gmail.com** · Bangalore, India · Open to Remote
-
-</div>
+Class XII (Science: PCM and Biology), 2025: 80% | Class X: 80%
