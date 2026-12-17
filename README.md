@@ -1,4 +1,4 @@
-# Ather Assadullah Peer
+# Ather Assadullah 
 
 **GenAI Engineer (Fresher) · AI/ML Intern Candidate · RAG and Agentic AI**
 
