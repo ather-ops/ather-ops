@@ -1,10 +1,10 @@
 {
   "user": "ather-ops",
-  "scraped": "2026-12-20T05:29:46",
+  "scraped": "2026-12-21T06:02:48",
   "first_year": "2025",
   "last_year": "2026",
-  "total": 1429,
-  "current_streak": 12,
+  "total": 1445,
+  "current_streak": 13,
   "longest_streak": 62,
   "days": [
     {
@@ -1829,6 +1829,11 @@
     },
     {
       "date": "2026-12-20",
+      "level": 2,
+      "count": 12
+    },
+    {
+      "date": "2026-12-21",
       "level": 1,
       "count": 6
     }
