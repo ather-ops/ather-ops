@@ -1,6 +1,6 @@
 {
   "user": "ather-ops",
-  "scraped": "2026-12-28T07:13:05",
+  "scraped": "2026-12-29T07:33:07",
   "first_year": "2025",
   "last_year": "2026",
   "total": 872,
@@ -1834,6 +1834,11 @@
     },
     {
       "date": "2026-12-28",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2026-12-29",
       "level": 0,
       "count": 0
     }
